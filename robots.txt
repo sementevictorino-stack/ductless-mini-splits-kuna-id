@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://example.com/sitemap.xml
+
+# Allow search engines to crawl all content
+Crawl-delay: 1
+
+# Block any sensitive areas (none for this site)
+# Disallow: /admin/
+# Disallow: /private/
+
+# Allow crawling of CSS and JS files for better indexing
+Allow: /css/
+Allow: /js/
+Allow: /images/
+
+# Allow all service and location pages
+Allow: /services/
+Allow: /locations/
